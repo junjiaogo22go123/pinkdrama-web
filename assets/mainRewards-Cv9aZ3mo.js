@@ -1,0 +1,1 @@
+import{d as a}from"./vendor-vue-BqmHX1KY.js";const i=a("mainRewards",{state:()=>({sequence:0,overlayActive:!1,entry:null}),actions:{open(r,e,t=!0){this.entry={id:++this.sequence,origin:r,reward:e.rewardModel??{coin:e.reward,primary:t}}},clear(){this.entry=null,this.overlayActive=!1}}});export{i as u};
